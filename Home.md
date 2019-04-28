@@ -1,7 +1,7 @@
 # Tetris
 ## Запуск
-* Запуск игры: python3 tetris.py
-* Запуск тестов: python3 test.py
+* Запуск игры: python tetris.py
+* Запуск тестов: python -m unittest test.py
 
 ## Файлы
 * tetris.py - основной код игры
